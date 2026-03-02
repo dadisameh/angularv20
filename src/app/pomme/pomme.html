@@ -1,0 +1,18 @@
+<div class="container">
+<h2>Liste des pommes</h2>
+
+<label>Choisir la couleur du pomme : </label>
+
+<select id="color" [(ngModel)]="selectedColor" (change)="applyFilter()">
+    <option value="">Tous les pommes</option>
+    <option value="vert">Vert</option>
+    <option value="rouge">Rouge</option>
+    <option value="bleu">Bleu</option>
+    <option orange>Orange</option>
+</select>
+<ul>
+    <li *ngFor="let pomme of filteredPomme" >
+        {{ pomme.name }} {{ pomme.color }}
+    </li>
+</ul>
+</div>
